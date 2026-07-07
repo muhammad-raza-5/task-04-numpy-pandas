@@ -159,7 +159,6 @@ The application performs the following analysis using Pandas and Matplotlib/Seab
 
 ---
 
-## Author
 
 Muhammad Raza
 
